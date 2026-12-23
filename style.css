@@ -260,3 +260,18 @@ a:focus-visible {
     color: var(--color-text-secondary);
 }
 
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+
+footer {
+    border-top: 1px solid var(--color-border);
+    background-color: var(--color-bg-surface);
+    padding-block: 1.2rem;
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+}
+
+footer p {
+    margin: 0;
+}
